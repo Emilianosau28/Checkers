@@ -1,0 +1,8 @@
+bin/
+
+# macOS junk
+.DS_Store
+
+# IDE files (optional)
+.idea/
+*.iml
